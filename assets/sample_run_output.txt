@@ -1,0 +1,148 @@
+=======================================================
+  SISTEM BARTER & JUAL BELI BARANG MAHASISWA KAMPUS
+=======================================================
+Akun demo: ADM01/admin123 | MHS01/raka123 | MHS02/dinda123
+
+[1] Login   [0] Keluar
+Pilih: 1
+ID Pengguna : MHS01
+Password    : *******
+
+=== MENU MAHASISWA (Raka Pratama | NIM: 20240140011) ===
+1. Lihat Semua Barang Tersedia
+2. Cari Barang (Nama / Kategori)
+3. Kelola Barang Milik Sendiri
+4. Ajukan Transaksi Jual Beli
+5. Ajukan Transaksi Barter
+6. Konfirmasi Tawaran Masuk
+7. Lihat Riwayat Transaksi Saya
+0. Logout
+Pilih menu: 1
+
+--- BARANG TERSEDIA DI KAMPUS ---
+ - [BRG-001] Buku Algoritma & Struktur Data | Kategori: Buku | Kondisi: Mulus, tidak ada coretan | Taksiran: Rp65,000 | Mode: Jual & Barter | Pemilik: Raka Pratama | Status: Tersedia
+ - [BRG-002] Kalkulator Ilmiah Casio fx-991EX | Kategori: Alat Kuliah | Kondisi: Normal, dus masih ada | Taksiran: Rp210,000 | Mode: Jual & Barter | Pemilik: Dinda Lestari | Status: Tersedia
+ - [BRG-003] Mouse Wireless Logitech M331 | Kategori: Elektronik | Kondisi: Pemakaian 4 bulan | Taksiran: Rp140,000 | Mode: Jual & Barter | Pemilik: Raka Pratama | Status: Tersedia
+ - [BRG-004] Jas Lab Teknik Ukuran L | Kategori: Perlengkapan | Kondisi: Bersih, jarang dipakai | Taksiran: Rp85,000 | Mode: Jual & Barter | Pemilik: Farhan Nugroho | Status: Tersedia
+ - [BRG-005] Stand Laptop Aluminium Lipat | Kategori: Elektronik | Kondisi: Baik | Taksiran: Rp75,000 | Mode: Hanya Jual | Pemilik: Dinda Lestari | Status: Tersedia
+
+=== MENU MAHASISWA (Raka Pratama | NIM: 20240140011) ===
+1. Lihat Semua Barang Tersedia
+2. Cari Barang (Nama / Kategori)
+3. Kelola Barang Milik Sendiri
+4. Ajukan Transaksi Jual Beli
+5. Ajukan Transaksi Barter
+6. Konfirmasi Tawaran Masuk
+7. Lihat Riwayat Transaksi Saya
+0. Logout
+Pilih menu: 5
+Kode barang yang diinginkan   : BRG-002
+Barang milik Anda yang tersedia:
+ - [BRG-001] Buku Algoritma & Struktur Data | Kategori: Buku | Kondisi: Mulus, tidak ada coretan | Taksiran: Rp65,000 | Mode: Jual & Barter | Pemilik: Raka Pratama | Status: Tersedia
+ - [BRG-003] Mouse Wireless Logitech M331 | Kategori: Elektronik | Kondisi: Pemakaian 4 bulan | Taksiran: Rp140,000 | Mode: Jual & Barter | Pemilik: Raka Pratama | Status: Tersedia
+Kode barang Anda untuk barter : BRG-003
+Tambahan uang (Rp) [0]        : 70000
+
+Pengajuan Barter [TRX-001] berhasil dicatat.
+Barang Diminta   : Kalkulator Ilmiah Casio fx-991EX (Rp210,000)
+Barang Ditawarkan: Mouse Wireless Logitech M331 (Rp140,000)
+Tambahan Uang    : Rp70,000
+Evaluasi Nilai   : Nilai tukar sepadan.
+Status           : Menunggu persetujuan Dinda Lestari.
+
+=== MENU MAHASISWA (Raka Pratama | NIM: 20240140011) ===
+1. Lihat Semua Barang Tersedia
+2. Cari Barang (Nama / Kategori)
+3. Kelola Barang Milik Sendiri
+4. Ajukan Transaksi Jual Beli
+5. Ajukan Transaksi Barter
+6. Konfirmasi Tawaran Masuk
+7. Lihat Riwayat Transaksi Saya
+0. Logout
+Pilih menu: 4
+Kode barang yang ingin dibeli : BRG-005
+Nominal tawaran (Rp)          : 70000
+Lokasi COD [Lobi Gedung F4]   : Lobi Gedung F4 UMY
+
+Pengajuan Jual Beli [TRX-002] berhasil dicatat.
+Barang   : Stand Laptop Aluminium Lipat
+Tawaran  : Rp70,000 (nego Rp5,000)
+COD      : Lobi Gedung F4 UMY
+Status   : Menunggu persetujuan Dinda Lestari.
+
+=== MENU MAHASISWA (Raka Pratama | NIM: 20240140011) ===
+1. Lihat Semua Barang Tersedia
+2. Cari Barang (Nama / Kategori)
+3. Kelola Barang Milik Sendiri
+4. Ajukan Transaksi Jual Beli
+5. Ajukan Transaksi Barter
+6. Konfirmasi Tawaran Masuk
+7. Lihat Riwayat Transaksi Saya
+0. Logout
+Pilih menu: 0
+Logout berhasil.
+
+[1] Login   [0] Keluar
+Pilih: 1
+ID Pengguna : MHS02
+Password    : ********
+
+=== MENU MAHASISWA (Dinda Lestari | NIM: 20240140024) ===
+1. Lihat Semua Barang Tersedia
+2. Cari Barang (Nama / Kategori)
+3. Kelola Barang Milik Sendiri
+4. Ajukan Transaksi Jual Beli
+5. Ajukan Transaksi Barter
+6. Konfirmasi Tawaran Masuk
+7. Lihat Riwayat Transaksi Saya
+0. Logout
+Pilih menu: 6
+
+--- TAWARAN MASUK ---
+ - [TRX-001] 20-12-2026 17:47 | Raka Pratama -> Dinda Lestari | Barang: Kalkulator Ilmiah Casio fx-991EX | Barter dengan Mouse Wireless Logitech M331 + Rp70,000 (sepadan) | Status: Menunggu
+ - [TRX-002] 20-12-2026 17:47 | Raka Pratama -> Dinda Lestari | Barang: Stand Laptop Aluminium Lipat | Jual Beli Rp70,000 (COD: Lobi Gedung F4 UMY) | Status: Menunggu
+Masukkan kode transaksi : TRX-001
+Setujui transaksi? (y/n): y
+Status transaksi TRX-001: Disetujui.
+
+=== MENU MAHASISWA (Dinda Lestari | NIM: 20240140024) ===
+1. Lihat Semua Barang Tersedia
+2. Cari Barang (Nama / Kategori)
+3. Kelola Barang Milik Sendiri
+4. Ajukan Transaksi Jual Beli
+5. Ajukan Transaksi Barter
+6. Konfirmasi Tawaran Masuk
+7. Lihat Riwayat Transaksi Saya
+0. Logout
+Pilih menu: 0
+Logout berhasil.
+
+[1] Login   [0] Keluar
+Pilih: 1
+ID Pengguna : ADM01
+Password    : ********
+
+=== MENU ADMIN (Siti Rahma - Kemahasiswaan FT) ===
+1. Lihat Semua Daftar Barang
+2. Hapus Barang yang Melanggar Aturan
+3. Lihat Daftar Pengguna
+4. Lihat Laporan Semua Transaksi
+0. Logout
+Pilih menu: 4
+
+=== DAFTAR SELURUH TRANSAKSI KAMPUS ===
+[TRX-001] 20-12-2026 17:47 | Raka Pratama -> Dinda Lestari | Barang: Kalkulator Ilmiah Casio fx-991EX | Barter dengan Mouse Wireless Logitech M331 + Rp70,000 (sepadan) | Status: Disetujui
+[TRX-002] 20-12-2026 17:47 | Raka Pratama -> Dinda Lestari | Barang: Stand Laptop Aluminium Lipat | Jual Beli Rp70,000 (COD: Lobi Gedung F4 UMY) | Status: Menunggu
+
+=== MENU ADMIN (Siti Rahma - Kemahasiswaan FT) ===
+1. Lihat Semua Daftar Barang
+2. Hapus Barang yang Melanggar Aturan
+3. Lihat Daftar Pengguna
+4. Lihat Laporan Semua Transaksi
+0. Logout
+Pilih menu: 0
+Logout berhasil.
+
+[1] Login   [0] Keluar
+Pilih: 0
+Terima kasih telah menggunakan sistem.
