@@ -1,0 +1,105 @@
+@startuml ClassDiagram_SistemBarterKampus
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam roundcorner 12
+skinparam class {
+    BackgroundColor White
+    BorderColor #333333
+}
+
+abstract class Pengguna {
+    - id_pengguna : str
+    - nama : str
+    - password : str
+    + get_id_pengguna() : str
+    + get_nama() : str
+    + set_password(password_baru : str) : None
+    + login(id_pengguna : str, password : str) : bool
+    + {abstract} tampilkan_menu() : None
+}
+
+class Admin {
+    - divisi : str
+    + get_divisi() : str
+    + hapus_barang_pelanggaran(daftar_barang : list, kode_barang : str) : bool
+    + lihat_semua_transaksi(daftar_transaksi : list) : str
+    + tampilkan_menu() : None
+}
+
+class Mahasiswa {
+    - nim : str
+    - prodi : str
+    - daftar_barang : list
+    + get_nim() : str
+    + get_prodi() : str
+    + get_daftar_barang() : list
+    + tambah_barang(barang : Barang) : None
+    + hapus_barang(kode_barang : str) : bool
+    + cari_barang(daftar_barang : list, kata_kunci : str, kategori : str) : list
+    + tampilkan_menu() : None
+}
+
+interface IPenilaianTransaksi {
+    + hitung_nilai() : float
+    + ringkasan_nilai() : str
+}
+
+abstract class Transaksi {
+    + {static} total_transaksi : int
+    # kode_transaksi : str
+    # tanggal : str
+    # status : str
+    # pengaju : Mahasiswa
+    # pemilik_barang : Mahasiswa
+    # barang_utama : Barang
+    + setujui() : None
+    + tolak() : None
+    + {abstract} proses_transaksi() : str
+    + info_transaksi() : str
+    + {static} get_total_transaksi() : int
+}
+
+class TransaksiJualBeli {
+    - nominal_tawaran : float
+    - lokasi_cod : str
+    + hitung_nilai() : float
+    + ringkasan_nilai() : str
+    + proses_transaksi() : str
+}
+
+class TransaksiBarter {
+    - barang_tawaran : Barang
+    - tambahan_uang : float
+    + hitung_nilai() : float
+    + ringkasan_nilai() : str
+    + setujui() : None
+    + proses_transaksi() : str
+}
+
+class Barang {
+    + {static} total_barang : int
+    - kode_barang : str
+    - nama_barang : str
+    - kategori : str
+    - kondisi : str
+    - harga_taksiran : float
+    - bisa_barter : bool
+    - tersedia : bool
+    - pemilik : Mahasiswa
+    + set_harga_taksiran(harga : float) : None
+    + set_tersedia(status : bool) : None
+    + info() : str
+    + {static} get_total_barang() : int
+}
+
+Pengguna <|-- Admin
+Pengguna <|-- Mahasiswa
+IPenilaianTransaksi <|.. Transaksi
+Transaksi <|-- TransaksiJualBeli
+Transaksi <|-- TransaksiBarter
+
+Mahasiswa "1" o-- "0..*" Barang : memiliki
+Mahasiswa "1" -- "0..*" Transaksi : mengajukan / menerima
+Transaksi "0..*" -- "1" Barang : merujuk
+
+@enduml

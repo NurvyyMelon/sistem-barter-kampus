@@ -1,0 +1,35 @@
+@startuml UseCaseDiagram_SistemBarterKampus
+left to right direction
+skinparam shadowing false
+skinparam packageStyle rectangle
+
+actor Admin
+actor Mahasiswa
+
+rectangle "Sistem Barter dan Jual Beli Kampus" {
+    usecase "Login" as UC1
+    usecase "Moderasi Barang dan Pengguna" as UC2
+    usecase "Lihat Laporan Transaksi" as UC3
+    usecase "Kelola Barang Milik Sendiri" as UC4
+    usecase "Cari Barang" as UC5
+    usecase "Ajukan Transaksi Jual Beli" as UC6
+    usecase "Ajukan Transaksi Barter" as UC7
+    usecase "Konfirmasi dan Lihat Riwayat Transaksi" as UC8
+    usecase "Hitung Nilai Transaksi" as UC9
+}
+
+Admin -- UC1
+Admin -- UC2
+Admin -- UC3
+
+UC1 -- Mahasiswa
+UC4 -- Mahasiswa
+UC5 -- Mahasiswa
+UC6 -- Mahasiswa
+UC7 -- Mahasiswa
+UC8 -- Mahasiswa
+
+UC6 ..> UC9 : <<include>>
+UC7 ..> UC9 : <<include>>
+
+@enduml
